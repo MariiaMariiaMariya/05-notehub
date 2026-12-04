@@ -1,0 +1,10 @@
+.input {
+  width: min(100%, 280px);
+  padding: 9px 12px;
+  border: 1px solid #d4d7dc;
+  border-radius: 5px;
+  background-color: #fff;
+  font: inherit;
+  color: #535862;
+}
+  

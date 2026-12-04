@@ -1,0 +1,31 @@
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pagination a {
+  display: grid;
+  min-width: 36px;
+  min-height: 36px;
+  padding: 4px 8px;
+  place-items: center;
+  border: 1px solid #e0e2e7;
+  border-radius: 5px;
+  color: #0875df;
+  cursor: pointer;
+}
+
+.active a {
+  border-color: #0875df;
+  background-color: #0875df;
+  color: #fff;
+}
+
+.disabled a {
+  opacity: 0.45;
+  cursor: default;
+}

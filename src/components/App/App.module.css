@@ -1,0 +1,41 @@
+.app {
+  max-width: 1440px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 16px clamp(16px, 4vw, 48px) 32px;
+}
+
+.toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e3e5e9;
+}
+
+.button {
+  grid-column: 3;
+  justify-self: end;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 5px;
+  background-color: #0875df;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+@media (max-width: 760px) {
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .toolbar nav {
+    order: 1;
+    width: 100%;
+  }
+}
